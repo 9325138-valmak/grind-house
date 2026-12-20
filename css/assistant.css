@@ -1,0 +1,12 @@
+/* The AI assistant in Grind House colors. The chat reads these --aic-* tokens through its shadow root. */
+aiconnect-chat {
+  --aic-font: "Inter", system-ui, sans-serif;
+  --aic-ink: #33261C;
+  --aic-muted: #7A6A5D;
+  --aic-ground: #F7F1E6;
+  --aic-surface: #FBF7EF;
+  --aic-border: #E4D8C6;
+  --aic-accent: #C1603C;
+  --aic-accent-ink: #FFF6F0;
+  --aic-focus: #A94D2B;
+}
